@@ -1,0 +1,10 @@
+.env
+.env.local
+.env*.local
+node_modules/
+.next/
+out/
+.vercel
+supabase/.temp/
+*.log
+.DS_Store
